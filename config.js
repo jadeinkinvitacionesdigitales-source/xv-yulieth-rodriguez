@@ -16,5 +16,5 @@ window.INVITACION = {
   // WhatsApp para confirmar (código de país + número, sin espacios ni +)
   whatsapp: "50760339853",
   // URL de la hoja de Google (Apps Script, termina en /exec). Vacía = confirmaciones por WhatsApp.
-  scriptUrl: ""
+  scriptUrl: "https://script.google.com/macros/s/AKfycbzHdYc21XrKskYR1NKoQ0WC27fIdhZszS2lxjOhQiJW0dJN5fJPLrvCOT6jzT4NsKeI5Q/exec"
 };
